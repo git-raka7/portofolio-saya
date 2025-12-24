@@ -1,0 +1,153 @@
+/* --- 1. IMPORT FONT --- */
+/* Menggunakan font Inter untuk teks biasa & Fira Code untuk nuansa koding */
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Inter:wght@400;600;800&display=swap');
+
+/* --- 2. PENGATURAN DASAR --- */
+body {
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden; /* Mencegah scroll ke samping saat animasi berjalan */
+}
+
+.font-mono {
+    font-family: 'Fira Code', monospace;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* --- 3. ANIMASI SCROLL (REVEAL) --- */
+/* Ini membuat elemen muncul perlahan dari bawah saat discroll */
+.reveal {
+    opacity: 0;
+    transform: translateY(50px); /* Mulai dari posisi agak ke bawah */
+    transition: all 1s ease-out; /* Durasi animasi halus */
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0); /* Kembali ke posisi normal */
+}
+
+/* --- 4. EFEK MENGETIK (TYPING CURSOR) --- */
+/* Tanda garis berkedip di sebelah teks */
+.typing-cursor::after {
+    content: '|';
+    animation: blink 1s step-end infinite;
+    color: #eab308; /* Warna Kuning (sesuai tema) */
+    font-weight: bold;
+    margin-left: 5px;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+/* --- 5. KARTU SKILL & PROYEK (INTERAKTIF) --- */
+.skill-card {
+    background-color: #18181b; /* Warna card-bg */
+    border: 1px solid #333;
+    padding: 2rem;
+    border-radius: 0.75rem;
+    text-align: center;
+    /* Efek membal yang halus saat disentuh mouse */
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    overflow: hidden;
+    cursor: default;
+}
+
+/* Saat mouse diarahkan (Hover) */
+.skill-card:hover {
+    border-color: #ef4444; /* Border jadi merah */
+    transform: translateY(-10px); /* Kartu naik ke atas */
+    box-shadow: 0 10px 30px -10px rgba(239, 68, 68, 0.3); /* Bayangan merah */
+}
+
+/* Garis kuning di bawah kartu saat hover */
+.skill-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background-color: #eab308; /* Kuning */
+    transition: width 0.3s ease;
+}
+
+.skill-card:hover::after {
+    width: 100%; /* Garis memanjang penuh */
+}
+
+/* --- 6. SCROLLBAR KUSTOM (Merah & Hitam) --- */
+::-webkit-scrollbar {
+    width: 10px;
+}
+::-webkit-scrollbar-track {
+    background: #0f0f0f; 
+}
+::-webkit-scrollbar-thumb {
+    background: #ef4444; /* Merah */
+    border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #dc2626; /* Merah lebih gelap saat diklik */
+}
+/* --- FOOTER & SOCIAL ICONS STYLE --- */
+
+/* Gaya Dasar Tombol (Lingkaran Abu Gelap) */
+.social-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+    height: 60px;
+    background-color: #1f1f1f; /* Abu gelap sesuai gambar */
+    color: #a1a1aa; /* Warna ikon awal (abu muda) */
+    border-radius: 50%; /* Membuat lingkaran sempurna */
+    font-size: 1.5rem;
+    text-decoration: none;
+    transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55); /* Animasi membal */
+    border: 1px solid #333; /* Garis tepi tipis */
+}
+
+/* --- EFEK HOVER (Saat Disentuh) --- */
+.social-icon:hover {
+    color: white; /* Ikon jadi putih */
+    transform: translateY(-8px) scale(1.1); /* Naik dan membesar sedikit */
+    border-color: transparent; /* Hilangkan border saat berwarna */
+}
+
+/* 1. Instagram (Gradasi) */
+.social-icon.instagram:hover {
+    background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+    box-shadow: 0 10px 25px rgba(214, 36, 159, 0.5); /* Glow Pink */
+}
+
+/* 2. TikTok (Hitam Pekat + Efek Glitch Merah/Cyan) */
+.social-icon.tiktok:hover {
+    background-color: #000;
+    text-shadow: 2px 2px 0px #FF0050, -2px -2px 0px #00F2EA;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    border: 1px solid #333;
+}
+
+/* 3. WhatsApp (Hijau) */
+.social-icon.whatsapp:hover {
+    background-color: #25D366;
+    box-shadow: 0 10px 25px rgba(37, 211, 102, 0.5); /* Glow Hijau */
+}
+
+/* 4. LinkedIn (Biru Profesional) */
+.social-icon.linkedin:hover {
+    background-color: #0077b5;
+    box-shadow: 0 10px 25px rgba(0, 119, 181, 0.5); /* Glow Biru */
+}
+
+/* 5. GitHub (Putih/Abu) */
+.social-icon.github:hover {
+    background-color: #333;
+    box-shadow: 0 10px 25px rgba(255, 255, 255, 0.3); /* Glow Putih */
+}
