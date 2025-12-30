@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portofolio Mahasiswa PTI</title>
+    <title>Portofolio</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link
       rel="stylesheet"
@@ -17,9 +17,8 @@
             colors: {
               "dark-bg": "#0f0f0f",
               "card-bg": "#18181b",
-              "accent-red":
-                "#ef4444" /* Merah sedikit lebih soft tapi modern */,
-              "accent-yellow": "#eab308" /* Kuning emas */,
+              "accent-red": "#ef4444",
+              "accent-yellow": "#eab308",
             },
           },
         },
@@ -37,7 +36,7 @@
           href="#"
           class="text-2xl font-bold font-mono text-white tracking-tighter"
         >
-          &lt;Dev<span class="text-accent-red">Code</span>/&gt;
+          &lt;M<span class="text-accent-red">bojo</span>/&gt;
         </a>
         <ul
           class="hidden md:flex space-x-8 text-sm font-semibold uppercase tracking-wide"
@@ -76,29 +75,12 @@
 
     <section
       id="home"
-      class="min-h-screen flex items-center pt-20 px-6 overflow-hidden"
+      class="min-h-screen flex items-center pt-20 px-6 overflow-hidden bg-dark-bg relative"
     >
       <div
-        class="container mx-auto flex flex-col md:flex-row items-center justify-between gap-12"
+        class="container mx-auto flex flex-col-reverse md:flex-row items-center justify-between gap-12"
       >
-        <div
-          class="w-full md:w-1/3 flex justify-center md:justify-end order-1 md:order-1"
-        >
-          <div class="relative w-64 h-64 md:w-80 md:h-80">
-            <div
-              class="absolute inset-0 bg-accent-red rounded-xl rotate-6 opacity-80"
-            ></div>
-            <div
-              class="absolute inset-0 bg-accent-yellow rounded-xl -rotate-6 opacity-80"
-            ></div>
-            <img
-              src="https://via.placeholder.com/400x400/333/ff3e3e?text=FOTO+KAMU"
-              alt="Foto Profil"
-              class="relative w-full h-full object-cover rounded-xl border-4 border-white shadow-2xl z-10 hover:scale-105 transition duration-500"
-            />
-          </div>
-        </div>
-
+        
         <div
           class="w-full md:w-6/12 space-y-6 text-center md:text-left reveal"
           style="transition-delay: 400ms"
@@ -125,12 +107,12 @@
             <span id="typing-text" class="text-white typing-cursor"></span>
           </h2>
 
-        <p
+          <p
             class="text-gray-400 leading-relaxed text-lg max-w-lg mx-auto md:mx-0"
-        >
-            Saya coder pemula yang menggabungkan <b>Pendidikan</b> dan <b>Teknologi</b>. Saya membangun
-            web dan aplikasi mobile yang tidak hanya canggih, tetapi juga
-            bermanfaat.
+          >
+            Saya progremer pemula yang menggabungkan <b>Pendidikan</b> dan
+            <b>Teknologi</b>. Saya membangun web dan aplikasi mobile yang tidak
+            hanya canggih, tetapi juga bermanfaat.
           </p>
 
           <div
@@ -143,331 +125,220 @@
               Lihat Portofolio
             </a>
             <a
-              href="https://github.com"
+              href="https://github.com/git-raka7"
               class="px-8 py-3 border border-gray-600 hover:border-white text-gray-300 hover:text-white font-bold rounded-lg transition transform hover:-translate-y-1 flex items-center justify-center gap-2"
             >
               <i class="fa-brands fa-github"></i> GitHub
             </a>
           </div>
         </div>
+
+        <div
+          class="w-full md:w-5/12 flex justify-center md:justify-end"
+        >
+          <div class="relative w-72 h-72 md:w-96 md:h-96 group">
+            <img
+              src="rauf.jpg"
+              alt="Foto Profil"
+              class="relative w-full h-full object-cover z-10 shadow-2xl rounded-full border-4 border-gray-800"
+            />
+          </div>
+        </div>
+
       </div>
     </section>
-
-    <section id="skills" class="py-24 bg-card-bg/30 relative">
+    <section id="about" class="py-20 bg-dark-bg relative">
       <div class="container mx-auto px-6">
-        <div class="text-center mb-16 reveal">
-          <h2 class="text-3xl md:text-4xl font-bold mb-4">
-            <span class="text-accent-yellow"></span>Skill
-          </h2>
-          <div class="w-20 h-1 bg-accent-red mx-auto rounded"></div>
-        </div>
-
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
-          <div class="skill-card reveal flex flex-col items-center">
-            <svg
-              class="h-16 w-16 mb-4"
-              viewBox="0 0 512 512"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path fill="#E34F26" d="M71,460 L30,0 L481,0 L440,460 L255,512" />
-              <path fill="#EF652A" d="M256,472 L405,431 L440,37 L256,37" />
-              <path
-                fill="#EBEBEB"
-                d="M256,208 L181,208 L176,150 L256,150 L256,94 L121,94 L114,167 L124,264 L256,264 P256,264 256,232 256,208 Z M256,355 L255,355 L192,338 L188,293 L132,293 L141,382 L256,414 Z"
-              />
-              <path
-                fill="#FFFFFF"
-                d="M255,208 L255,264 L335,264 L328,338 L255,355 L255,414 L370,382 L385,150 L255,150 Z M255,94 L255,150 L389,150 L394,94 L255,94 Z"
-              />
-            </svg>
-            <h3 class="font-bold text-lg">HTML5</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+          <div class="reveal">
+            <h2 class="text-3xl font-bold mb-6 text-white">
+              <span class="text-accent-red">/</span> Tentang Saya
+            </h2>
+            <p class="text-gray-400 leading-relaxed mb-4">
+              Saya adalah mahasiswa semester 5 jurusan
+              <b>Pendidikan Teknologi Informasi</b> yang memiliki ketertarikan
+              mendalam pada pengembangan perangkat lunak dan inovasi pendidikan.
+            </p>
+            <p class="text-gray-400 leading-relaxed mb-6">
+              Meskipun latar belakang saya adalah pendidikan, saya aktif
+              mengasah skill teknis di luar jam kuliah. Saya percaya bahwa
+              kombinasi antara pemahaman pedagogi (cara mengajar) dan kemampuan
+              coding adalah kunci untuk menciptakan (Teknologi Pendidikan) masa
+              depan.
+            </p>
           </div>
 
-          <div
-            class="skill-card reveal flex flex-col items-center"
-            style="transition-delay: 100ms"
-          >
-            <svg
-              class="h-16 w-16 mb-4"
-              viewBox="0 0 512 512"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path
-                fill="#1572B6"
-                d="M30,0 L481,0 L440,460 L255,512 L71,460 L30,0 Z"
-              />
-              <path
-                fill="#33A9DC"
-                d="M256,472 L405,431 L440,37 L256,37 L256,472 Z"
-              />
-              <path
-                fill="#FFFFFF"
-                d="M256,94 L120,94 L114,167 L256,167 L256,94 Z M124,244 L139,381 L256,414 L256,355 L193,338 L188,293 L132,293 L124,244 Z M256,264 L181,264 L176,208 L256,208 L256,264 Z"
-              />
-              <path
-                fill="#EBEBEB"
-                d="M255,94 L255,167 L397,167 L390,244 L255,244 L255,317 L385,317 L370,381 L255,414 L255,472 L405,430 L440,37 L255,37 L255,94 Z M255,381 L255,317 L320,317 L327,244 L255,244 L255,167 L335,167 L341,94 L255,94 L255,381 Z"
-              />
-            </svg>
-            <h3 class="font-bold text-lg">CSS3</h3>
-          </div>
+          <div class="reveal" style="transition-delay: 200ms">
+            <h2 class="text-3xl font-bold mb-6 text-white">
+              <span class="text-accent-yellow">/</span> Pendidikan
+            </h2>
 
-          <div
-            class="skill-card reveal flex flex-col items-center"
-            style="transition-delay: 200ms"
-          >
-            <svg
-              class="h-16 w-16 mb-4 overflow-hidden rounded"
-              viewBox="0 0 2500 2500"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path fill="#F0DB4F" d="M0 0h2500v2500H0z" />
-              <path
-                fill="#323330"
-                d="M1385.9 1743.1c0 119.6-62.8 209.3-210.2 209.3-103.9 0-177.4-51.3-211.6-149.9l114.2-72.4c19.3 45.4 65.6 84.9 125.5 84.9 67.5 0 98.4-30 98.4-74.3 0-53.4-42.3-78-155.4-127.2-148.3-64.6-227.5-160.5-227.5-288.2 0-120.5 87.4-209.6 231.4-209.6 110.7 0 178.3 44.2 216.1 135.3l-113 73.2c-22.3-44.2-60.5-73.2-124.4-73.2-51.3 0-84 26.4-84 62.6 0 49.5 43.3 74.7 157.9 125.2 162.2 69.1 219.5 157.3 219.5 287.1m490.9 35.9c0 153.8-107.7 224.6-262.3 224.6-119.1 0-181.5-61.7-232.1-152.3l113-73.9c26.8 51.3 77.1 88 138.3 88 87.9 0 124.3-46.1 124.3-110.1 0-62.1-34.8-103.9-116.5-103.9h-77.5V1530h77.5c67.2 0 103.3-32 103.3-89 0-57.2-38.1-84-92.5-84-59.8 0-112.1 31.6-136.6 93.1l-114.2-66.6c46.1-114.2 145.7-164.3 253.1-164.3 142.1 0 227.8 72.2 227.8 202.3 0 84-53.7 142.1-124.7 167.2 86.5 26.4 144.2 88.7 144.2 207"
-              />
-            </svg>
-            <h3 class="font-bold text-lg">JavaScript</h3>
-          </div>
+            <div class="relative border-l-2 border-gray-800 ml-3 space-y-10">
+              <div class="relative pl-8">
+                <div
+                  class="absolute -left-[9px] top-1 w-5 h-5 bg-accent-red rounded-full border-4 border-dark-bg"
+                ></div>
 
-          <div
-            class="skill-card reveal flex flex-col items-center"
-            style="transition-delay: 300ms"
-          >
-            <svg
-              class="h-16 w-16 mb-4"
-              viewBox="0 0 256 256"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path
-                fill="#777BB4"
-                d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zm0 232c-57.4 0-104-46.6-104-104S70.6 24 128 24s104 46.6 104 104-46.6 104-104 104z"
-              />
-              <path
-                fill="#777BB4"
-                d="M74.1 144.1h-7.2c-2 0-4.1.2-6.1.6-.9-2.8-1.8-5.7-2.6-8.5 0 0 9.1 0 15.4 0 11.7 0 18.8-2.8 21.3-8.5 2.4-5.7.9-13.4-4.4-13.4h-24l-4.5 21.9-25.2 44.9h14.8l2.8-9.1h12.4l1.8 9.1h15.1l-4.9-23.2zm-28.6-21.9h9.6c.6 0 1.3 0 2 .2 1.8 2 1.3 4.9-.4 6.3-2.4 2-6.3 2-10.3 2h-7.2l6.3-8.5zm80.4-21.9c-9.1 2.6-18.2 5.7-27.2 9.1 0 0-2.2 0-3.3.6-.4 1.3-.9 2.8-1.3 4.4-3.5 11.5-6.9 22.8-10.3 34.4H99.1l25.6-44.9 15-50c4.9 0 10.2-.2 15.4-.4.9 2.8 1.8 5.7 2.6 8.5 1.3 0 2.8 0 4.4.2 14.8 0 23.6 7.6 18.8 23.2-3.7 12.4-14.5 14.8-29.1 15zm-35.6 8.5h9.1c7.4 0 13.2-1.5 15.4-8.9.4-1.3.8-2.8 1.1-4.4 1.1-4.1-.6-7-4.9-7h-8.3l-12.4 20.3zm106.6 0h-7.2c-2 0-4.1.2-6.1.6-.9-2.8-1.8-5.7-2.6-8.5 0 0 9.1 0 15.4 0 11.7 0 18.8-2.8 21.3-8.5 2.4-5.7.9-13.4-4.4-13.4h-24l-4.5 21.9-25.2 44.9h14.8l2.8-9.1h12.4l1.8 9.1H225l-4.9-23.2zm-28.4-21.9h9.6c.6 0 1.3 0 2 .2 1.8 2 1.3 4.9-.4 6.3-2.4 2-6.3 2-10.3 2h-7.2l6.3-8.5z"
-              />
-            </svg>
-            <h3 class="font-bold text-lg">PHP</h3>
-          </div>
+                <h3 class="text-xl font-bold text-white">
+                  STKIP PGRI SITUBONDO
+                </h3>
+                <span class="text-xs font-mono text-accent-yellow mb-1 block"
+                  >2021 - Sekarang (Saat ini Semester 5)</span
+                >
+                <p class="text-gray-400 text-sm mt-2">
+                  S1 Pendidikan Teknologi Informasi.<br />
+                  Fokus: Pengembangan Media Pembelajaran & Web Development.
+                </p>
+              </div>
 
-          <div
-            class="skill-card reveal flex flex-col items-center"
-            style="transition-delay: 400ms"
-          >
-            <svg
-              class="h-16 w-16 mb-4"
-              viewBox="0 0 166 202"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path
-                fill="#42A5F5"
-                d="M100.7 0L0 100.7 33.6 134.3 167.9 0h-67.2z"
-              />
-              <path
-                fill="#42A5F5"
-                d="M134.3 167.9L100.7 201.5H168l.2-.2v-67l-33.9 33.6z"
-              />
-              <path
-                fill="#0D47A1"
-                d="M134.3 167.9L117.4 184.8 84 151.4 98.1 137.3z"
-              />
-              <path
-                fill="#00BCD4"
-                d="M84 151.4L33.6 101 67.2 67.4l83.8 83.8z"
-              />
-            </svg>
-            <h3 class="font-bold text-lg">Flutter</h3>
-          </div>
+              <div class="relative pl-8">
+                <div
+                  class="absolute -left-[9px] top-1 w-5 h-5 bg-gray-600 rounded-full border-4 border-dark-bg group-hover:bg-accent-yellow transition"
+                ></div>
 
-          <div
-            class="skill-card reveal flex flex-col items-center"
-            style="transition-delay: 500ms"
-          >
-            <svg
-              class="h-16 w-16 mb-4"
-              viewBox="0 0 384 384"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path
-                fill="#40C4FF"
-                d="M231 272L194 193L194 192C148 145 147 144 139 135L91 81C68 54 33 22 32 22C32 21 58 22 118 22L226 22L352 184L231 272Z"
-              />
-              <path
-                fill="#01579B"
-                d="M227 22L159 22C110 22 108 22 98 34L25 119C23 121 23 124 25 126L159 264L230 270L352 182L227 22Z"
-              />
-              <path
-                fill="#40C4FF"
-                d="M91 81L139 135C147 144 148 145 194 192L194 193L231 272L158 360C157 361 157 361 156 362C152 364 147 362 146 358C146 358 146 358 146 358L22 128C21 126 21 123 23 121L91 81Z"
-              />
-              <path
-                fill="#29B6F6"
-                d="M232 271L156 362L25 126C23 124 23 121 25 119L159 264L232 271Z"
-              />
-              <path
-                fill="#0277BD"
-                d="M156 362C157 361 157 361 158 360L230 270L159 264C157 266 156 362 156 362Z"
-              />
-            </svg>
-            <h3 class="font-bold text-lg">Dart</h3>
-          </div>
-
-          <div
-            class="skill-card reveal flex flex-col items-center"
-            style="transition-delay: 600ms"
-          >
-            <svg
-              class="h-16 w-16 mb-4"
-              viewBox="0 0 98 96"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path
-                fill="#F0F6FC"
-                d="M48.854 0C21.839 0 0 22 0 49.217c0 21.756 13.993 40.172 33.405 46.69 2.427.49 3.316-1.059 3.316-2.362 0-1.141-.08-5.052-.08-9.127-13.59 2.934-16.42-5.867-16.42-5.867-2.184-5.704-5.42-7.17-5.42-7.17-4.448-3.015.324-3.015.324-3.015 4.934.326 7.523 5.052 7.523 5.052 4.367 7.496 11.405 5.378 14.235 4.074.404-3.178 1.699-5.378 3.074-6.6-10.839-1.141-22.243-5.378-22.243-24.283 0-5.378 1.94-9.778 5.014-13.2-.485-1.222-2.184-6.275.486-13.038 0 0 4.125-1.304 13.426 5.052a46.97 46.97 0 0 1 12.214-1.63c4.125 0 8.33.571 12.213 1.63 9.302-6.356 13.427-5.052 13.427-5.052 2.67 6.763.97 11.816.485 13.038 3.155 3.422 5.015 7.822 5.015 13.2 0 18.905-11.404 23.06-22.324 24.283 1.78 1.548 3.316 4.481 3.316 9.126 0 6.6-.08 11.897-.08 13.526 0 1.304.89 2.853 3.316 2.364 19.412-6.52 33.405-24.935 33.405-46.691C97.707 22 75.788 0 48.854 0z"
-              />
-            </svg>
-            <h3 class="font-bold text-lg">GitHub</h3>
-          </div>
-
-          <div
-            class="skill-card reveal flex flex-col items-center"
-            style="transition-delay: 700ms"
-          >
-            <svg
-              class="h-16 w-16 mb-4"
-              viewBox="0 0 120 120"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path
-                fill="#FF2D20"
-                d="M16 20 4 40h24L16 20zm0-16 40 20H24L16 4zm0 56 16 4H24l-8-4zm52 4 8 4H68l8-4zM48 52H24L4 92h8l36-40zM84 8 68 16H52L36 8h48zm-4 32H64l20 24 24-4L80 40zM36 92h80L104 84 36 92zM80 52 48 84h56L80 52zM28 20h24L36 8 28 20zM20 64h16l-8-4-8 4zM52 24h24L68 16 52 24zM88 32h24L96 28 88 32zM4 48h24L16 40 4 48z"
-              />
-            </svg>
-            <h3 class="font-bold text-lg">Laravel</h3>
+                <h3 class="text-xl font-bold text-white">
+                  Madrasah Aliyah Salafiyah Syafi'iyah Sukorejo
+                </h3>
+                <span class="text-xs font-mono text-gray-500 mb-1 block"
+                  >2019 - 2022</span
+                >
+                <p class="text-gray-400 text-sm mt-2">Jurusan IPS.<br /></p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="projects" class="py-24 bg-dark-bg relative">
-        <div class="container mx-auto px-6">
-            
-            <div class="flex flex-col md:flex-row justify-between items-end mb-12 reveal">
-                <div>
-                    <h2 class="text-3xl md:text-4xl font-bold mb-2 text-white">
-                        <span class="text-accent-red">#</span> Proyek Unggulan
-                    </h2>
-                    <p class="text-gray-400">Koleksi tugas kuliah & eksplorasi pribadi.</p>
-                </div>
-                <a href="https://github.com/username_kamu" target="_blank" class="text-accent-yellow hover:text-white transition mt-4 md:mt-0 text-sm font-mono border-b border-accent-yellow pb-1">
-                    Lihat repositori lainnya &rarr;
-                </a>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                
-                <div class="group bg-[#18181b] border border-gray-800 hover:border-accent-red rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-2 reveal">
-                    <div class="h-48 overflow-hidden relative">
-                        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition duration-300 z-10 flex items-center justify-center">
-                            <a href="#" class="px-4 py-2 bg-accent-red text-white rounded font-bold transform translate-y-4 group-hover:translate-y-0 transition duration-300">
-                                Detail Proyek
-                            </a>
-                        </div>
-                        <img src="https://via.placeholder.com/600x400/111/ff3e3e?text=Web+Sekolah" alt="Project 1" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
-                    </div>
-
-                    <div class="p-6">
-                        <div class="flex justify-between items-start mb-4">
-                            <span class="text-xs font-mono font-bold text-accent-yellow border border-accent-yellow/30 px-2 py-1 rounded bg-accent-yellow/10">
-                                Tugas Kuliah
-                            </span>
-                            <div class="flex gap-3 text-gray-400">
-                                <a href="#" title="Source Code" class="hover:text-white transition"><i class="fa-brands fa-github text-lg"></i></a>
-                                <a href="#" title="Live Demo" class="hover:text-white transition"><i class="fa-solid fa-arrow-up-right-from-square text-lg"></i></a>
-                            </div>
-                        </div>
-
-                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-accent-red transition">Web Profil Sekolah</h3>
-                        <p class="text-gray-400 text-sm mb-4 line-clamp-3">
-                            Website statis responsif untuk menampilkan profil sekolah, visi misi, dan galeri kegiatan. Dibuat untuk memenuhi tugas Pemrograman Web 1.
-                        </p>
-                        
-                        <div class="flex flex-wrap gap-2 mt-auto">
-                            <span class="text-xs text-gray-300 bg-gray-800 px-2 py-1 rounded">HTML5</span>
-                            <span class="text-xs text-gray-300 bg-gray-800 px-2 py-1 rounded">CSS Native</span>
-                            <span class="text-xs text-gray-300 bg-gray-800 px-2 py-1 rounded">Bootstrap</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="group bg-[#18181b] border border-gray-800 hover:border-accent-yellow rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-2 reveal" style="transition-delay: 200ms;">
-                    <div class="h-48 overflow-hidden relative">
-                         <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition duration-300 z-10 flex items-center justify-center">
-                            <a href="#" class="px-4 py-2 bg-accent-yellow text-black rounded font-bold transform translate-y-4 group-hover:translate-y-0 transition duration-300">
-                                Detail Proyek
-                            </a>
-                        </div>
-                        <img src="https://via.placeholder.com/600x400/111/facc15?text=ToDo+App" alt="Project 2" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
-                    </div>
-
-                    <div class="p-6">
-                        <div class="flex justify-between items-start mb-4">
-                            <span class="text-xs font-mono font-bold text-green-400 border border-green-400/30 px-2 py-1 rounded bg-green-400/10">
-                                Personal Project
-                            </span>
-                            <div class="flex gap-3 text-gray-400">
-                                <a href="#" title="Source Code" class="hover:text-white transition"><i class="fa-brands fa-github text-lg"></i></a>
-                            </div>
-                        </div>
-
-                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-accent-yellow transition">Simple To-Do App</h3>
-                        <p class="text-gray-400 text-sm mb-4 line-clamp-3">
-                            Aplikasi manajemen tugas sederhana dengan fitur CRUD (Create, Read, Update, Delete) menggunakan LocalStorage browser.
-                        </p>
-                        
-                        <div class="flex flex-wrap gap-2 mt-auto">
-                            <span class="text-xs text-gray-300 bg-gray-800 px-2 py-1 rounded">JavaScript DOM</span>
-                            <span class="text-xs text-gray-300 bg-gray-800 px-2 py-1 rounded">Tailwind</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="group bg-[#18181b] border border-gray-800 hover:border-blue-500 rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-2 reveal" style="transition-delay: 400ms;">
-                    <div class="h-48 overflow-hidden relative">
-                        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition duration-300 z-10 flex items-center justify-center">
-                            <a href="#" class="px-4 py-2 bg-blue-500 text-white rounded font-bold transform translate-y-4 group-hover:translate-y-0 transition duration-300">
-                                Detail Proyek
-                            </a>
-                        </div>
-                        <img src="https://via.placeholder.com/600x400/111/3b82f6?text=Login+UI" alt="Project 3" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
-                    </div>
-
-                    <div class="p-6">
-                        <div class="flex justify-between items-start mb-4">
-                            <span class="text-xs font-mono font-bold text-blue-400 border border-blue-400/30 px-2 py-1 rounded bg-blue-400/10">
-                                UI Eksplorasi
-                            </span>
-                            <div class="flex gap-3 text-gray-400">
-                                <a href="#" title="Source Code" class="hover:text-white transition"><i class="fa-brands fa-github text-lg"></i></a>
-                            </div>
-                        </div>
-
-                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-blue-500 transition">Modern Login Page</h3>
-                        <p class="text-gray-400 text-sm mb-4 line-clamp-3">
-                            Eksperimen membuat halaman login modern dengan animasi CSS dan validasi form menggunakan JavaScript dasar.
-                        </p>
-                        
-                        <div class="flex flex-wrap gap-2 mt-auto">
-                            <span class="text-xs text-gray-300 bg-gray-800 px-2 py-1 rounded">CSS Animation</span>
-                            <span class="text-xs text-gray-300 bg-gray-800 px-2 py-1 rounded">HTML</span>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
+    <section id="skills" class="py-24 bg-dark-bg relative">
+      <div class="container mx-auto px-6">
+        
+        <div class="text-center mb-16 reveal">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">
+            <span class="text-accent-red"></span> Tech Stack
+          </h2>
+          <p class="text-gray-400">Teknologi dan tools yang saya gunakan.</p>
         </div>
+
+        <div class="skills-grid reveal">
+          
+          <div class="new-skill-card">
+            <i class="fa-brands fa-html5" style="color: #e34f26;"></i>
+            <h3>HTML</h3>
+          </div>
+
+          <div class="new-skill-card">
+            <i class="fa-brands fa-css3-alt" style="color: #1572b6;"></i>
+            <h3>CSS</h3>
+          </div>
+
+          <div class="new-skill-card">
+            <i class="fa-brands fa-js" style="color: #f7df1e;"></i>
+            <h3>JavaScript</h3>
+          </div>
+
+          <div class="new-skill-card">
+            <i class="fa-brands fa-php" style="color: #777bb4;"></i>
+            <h3>PHP</h3>
+          </div>
+
+          <div class="new-skill-card">
+            <i class="fa-brands fa-laravel" style="color: #ff2d20;"></i>
+            <h3>Laravel</h3>
+          </div>
+
+          <div class="new-skill-card">
+            <i class="fa-brands fa-git-alt" style="color: #f05032;"></i>
+            <h3>Git</h3>
+          </div>
+
+          <div class="new-skill-card">
+            <i class="fa-solid fa-database" style="color: #4479a1;"></i>
+            <h3>MySQL</h3>
+          </div>
+
+          <div class="new-skill-card">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 166 202" class="skill-svg">
+              <path fill="#42A5F5" d="M100.7 0L0 100.7 33.6 134.3 167.9 0h-67.2z"/>
+              <path fill="#42A5F5" d="M134.3 167.9L100.7 201.5H168l.2-.2v-67l-33.9 33.6z"/>
+              <path fill="#0D47A1" d="M134.3 167.9L117.4 184.8 84 151.4 98.1 137.3z"/>
+              <path fill="#00BCD4" d="M84 151.4L33.6 101 67.2 67.4l83.8 83.8z"/>
+            </svg>
+            <h3>Flutter</h3>
+          </div>
+        </div>
+      </div>
     </section>
+        </div>
+      </div>
+    </section>
+    <section id="projects" class="py-24 bg-dark-bg relative">
+      <div class="container mx-auto px-6">
+        
+        <div class="flex flex-wrap justify-center gap-8">
+          <div
+            class="group bg-[#18181b] border border-gray-800 hover:border-accent-red rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-2 reveal"
+          >
+  
+
+            <div class="group bg-[#18181b] border border-gray-800 hover:border-accent-red rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-2 reveal">
+  
+  < 
+    <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition duration-300 z-10 flex items-center justify-center">
+      
+      <a 
+        href="https://smkn1prajekan.sch.id/" 
+        target="_blank"
+        class="px-4 py-2 bg-accent-red text-white rounded font-bold transform translate-y-4 group-hover:translate-y-0 transition duration-300 shadow-lg"
+      >
+        Kunjungi Website
+      </a>
+    </div>
+
+    <img 
+      src="image.png" 
+      alt="Web SMKN 1 Prajekan" 
+      class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500" 
+    />
+  </div>
+
+  <div class="p-6">
+    <div class="flex justify-between items-start mb-4">
+      <span class="text-xs font-mono font-bold text-accent-yellow border border-accent-yellow/30 px-2 py-1 rounded bg-accent-yellow/10">
+        Team Project
+      </span>
+
+      <div class="flex gap-3 text-gray-400">
+        <a href="#" title="Source Code" class="hover:text-white transition">
+          <i class="fa-brands fa-github text-lg"></i>
+        </a>
+
+        <a 
+          href="https://smkn1prajekan.sch.id/" 
+          target="_blank" 
+          title="Lihat Website Asli" 
+          class="hover:text-white transition"
+        >
+          <i class="fa-solid fa-arrow-up-right-from-square text-lg"></i>
+        </a>
+      </div>
+    </div>
+
+    <h3 class="text-xl font-bold text-white mb-2 group-hover:text-accent-red transition">
+      Web Profil Sekolah
+    </h3>
+    <p class="text-gray-400 text-sm mb-4 line-clamp-3">
+      Website statis responsif untuk menampilkan profil sekolah, visi misi, dan galeri kegiatan. Dibuat untuk membantu publikasi informasi sekolah.
+    </p>
+
+    <div class="flex flex-wrap gap-2 mt-auto">
+      <span class="text-xs text-gray-300 bg-gray-800 px-2 py-1 rounded">Laravel</span>
+    </div>
+  </div>
+</div>
+
+    </section>
+
     <footer id="contact" class="bg-black pt-20 pb-10 border-t border-gray-900">
       <div class="container mx-auto px-6 text-center">
         <div class="mb-10 reveal">
@@ -477,8 +348,9 @@
           <p
             class="text-gray-400 max-w-xl mx-auto text-sm md:text-base leading-relaxed"
           >
-            Jika tertarik berkolaborasi atau sekadar ingin berteman dan berdiskusi seputar Web &
-            Mobile Development? Hubungi dan berteman dengan saya melalui media sosial di bawah ini.
+            Ayok berteman dan
+            ngobrol seputar Web & Mobile Development. Hubungi dan berteman
+            dengan saya melalui media sosial di bawah ini.
           </p>
         </div>
 
@@ -495,21 +367,21 @@
           </a>
 
           <a
-            href="https://tiktok.com/@username_kamu"
-            target="_blank"
-            class="social-icon tiktok"
-          >
-            <i class="fa-brands fa-tiktok"></i>
-          </a>
-
-          <a
-            href="https://wa.me/6281234567890"
+            href="https://wa.me/6281316568757"
             target="_blank"
             class="social-icon whatsapp"
           >
             <i class="fa-brands fa-whatsapp"></i>
           </a>
+          <a
+            href="mailto:raufzulkarnain7@gmail.com"
+            class="social-icon email"
+            title="Kirim Email"
+          >
+            <i class="fa-solid fa-envelope"></i>
+          </a>
 
+          </a>
           <a
             href="https://www.linkedin.com/in/rauf-zulkarnain-863a46285?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
             target="_blank"
@@ -519,7 +391,7 @@
           </a>
 
           <a
-            href="https://github.com/username_kamu"
+            href="https://github.com/git-raka7"
             target="_blank"
             class="social-icon github"
           >
@@ -531,16 +403,15 @@
           class="text-sm text-gray-600 reveal"
           style="transition-delay: 400ms"
         >
-          <p>© 2024 Mahasiswa PTI. All Rights Reserved.</p>
+          <p>
+            © 2024 Mahasiswa PTI. All Rights Reserved. <br />
+            <span class="mt-2 inline-block">
+              <i class="fa-solid fa-code text-accent-red"></i> oleh
+              <span class="text-white font-bold">Rauf</span>
+            </span>
+          </p>
         </div>
       </div>
-    </footer>
-
-    <footer class="bg-card-bg border-t border-gray-800 py-8 text-center">
-      <p class="text-gray-500">
-        <i class="fa-solid fa-code text-accent-red"></i> oleh
-        <span class="text-white font-bold">Rauf</span>
-      </p>
     </footer>
 
     <script src="script.js"></script>
